@@ -87,7 +87,7 @@ export const jetSkiAddon = {
   price: jetSkiAddonPrice,
   durationHours: 1,
   quantities: [0, 1, 2] as const,
-  image: image("jet-ski-addon", 1080, 720, 1200),
+  image: image("jet-ski-addon-v2", 1080, 720, 1200),
   alt: { en: "Jet ski add-on in Marbella", es: "Extra de Jet Ski en Marbella", fr: "Option Jet Ski à Marbella", de: "Jet Ski-Zusatzoption in Marbella" },
   location: locations["puerto-banus"],
   title: { en: "Jet Ski add-on", es: "Extra Jet Ski", fr: "Option Jet Ski", de: "Jet Ski Zusatzoption" },
