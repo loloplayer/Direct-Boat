@@ -48,6 +48,8 @@ export const fleetPrices: Record<string, PriceOption[]> = {
   ],
 };
 
+export const jetSkiAddonPrice = 200;
+
 export const activityPrices: Record<string, PriceOption[]> = {
   parasailing: [
     { label: label("1 person", "1 persona", "1 personne"), price: 80 },

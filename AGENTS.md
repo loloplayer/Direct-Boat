@@ -9,4 +9,6 @@ Project SEO rule: A shared route registry drives localized alternatives, sitemap
 Project content rule: Localized intent guides use centralized vessel data and price tables rather than copied rates, so editorial pages remain accurate when fleet prices change.
 Project build rule: Production builds must fail if any registered route cannot prerender its canonical and main H1; transient build-only rendering is not an application backend.
 Project catalog knowledge rule: Generate private fleet and activity assistant knowledge from the central catalog during production builds and before function deployment, so booking channels, inclusions and rates cannot drift.
+Project booking policy rule: Keep localized payment and captain-cancellation wording in shared booking policy data so FAQ, terms, guides and assistant agree.
+Project add-on rule: Keep optional charter extras in the central catalog and pass their selected quantities to the existing boat booking message; never register an add-on as a standalone activity.
 Project activity booking rule: Remaining water activity cards use The Point referral tracking, so partner inquiries keep the correct booking channel.

@@ -1,9 +1,14 @@
 import { writeFile } from "node:fs/promises";
 import { resolve } from "node:path";
-import { boats, waterActivities } from "../src/data/siteData";
+import { boats, waterActivities, jetSkiAddon } from "../src/data/siteData";
+
+import { bookingPolicies } from "../src/data/bookingPolicies";
 
 export const fleetKnowledge = [
   "Authoritative fleet and pricing:",
+  bookingPolicies.en.payment,
+  bookingPolicies.en.weather,
+  `Jet Ski add-on only: EUR ${jetSkiAddon.price} per Jet Ski for ${jetSkiAddon.durationHours} hour, VAT included, booked together with any private boat charter through Banús Charters WhatsApp. Guests can request 1 or 2 Jet Skis. Location: ${jetSkiAddon.location.name.en}. No standalone Jet Ski activity or standalone rates are offered.`,
   "Private charter booking: Banús Charters WhatsApp +34 600 63 71 18 (https://wa.me/34600637118).",
   ...boats.map(boat => `${boat.name}: ${boat.type.en}, ${boat.length ?? "length not specified"}, max ${boat.maxGuests} guests${boat.slug === "catamaran-bali-4" ? " plus 2 crew" : ""}. Departure: ${boat.location.name.en}, ${boat.location.address.en}. Private prices: ${boat.prices.map(p => `${p.label.en} EUR ${p.price}`).join("; ")}. Includes ${boat.includes.map(i => i.en).join(", ")}.`),
   ...waterActivities.map(activity => `${activity.title.en}: ${activity.description.en} Location: ${activity.location.name.en}, ${activity.location.address.en}. Prices: ${activity.prices.map(p => `${p.label.en} EUR ${p.price}`).join("; ")}. Booking: ${activity.booking === "company" ? "Banús Charters WhatsApp +34 600 63 71 18" : "directly with The Point WhatsApp +34 622 26 49 91, mentioning Banús Charters"}.`),

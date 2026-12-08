@@ -4,7 +4,7 @@ import sundancer_2000 from "../assets/fleet/sundancer-2000.webp.asset.json";
 import sea_ray_260_640 from "../assets/fleet/sea-ray-260-640.webp.asset.json";
 import sea_ray_260_1200 from "../assets/fleet/sea-ray-260-1200.webp.asset.json";
 import sea_ray_260_2000 from "../assets/fleet/sea-ray-260-2000.webp.asset.json";
-import { activityPrices, fleetPrices, type Lang, type Localized, type PriceOption } from "./fleet";
+import { activityPrices, fleetPrices, jetSkiAddonPrice, type Lang, type Localized, type PriceOption } from "./fleet";
 
 export type { Lang, Localized, PriceOption } from "./fleet";
 
@@ -81,6 +81,21 @@ export interface ServiceLocation { id: LocationId; name: Localized; shortName: L
 export const locations: Record<LocationId, ServiceLocation> = {
   "puerto-banus": { id: "puerto-banus", name: l("Puerto Banús", "Puerto Banús", "Puerto Banús"), shortName: l("Puerto Banús", "Puerto Banús", "Puerto Banús"), address: l("Puerto Banús, Marbella", "Puerto Banús, Marbella", "Puerto Banús, Marbella"), latitude: 36.483611, longitude: -4.950556 },
   "the-point": { id: "the-point", name: l("The Point beach, Marbella", "The Point beach, Marbella", "The Point beach, Marbella"), shortName: l("The Point beach", "The Point beach", "The Point beach"), address: l("Marbella centre, 15 min from Puerto Banús", "Marbella centro, a 15 min de Puerto Banús", "Centre de Marbella, à 15 min de Puerto Banús"), latitude: 36.507, longitude: -4.878 },
+};
+
+export const jetSkiAddon = {
+  price: jetSkiAddonPrice,
+  durationHours: 1,
+  quantities: [0, 1, 2] as const,
+  image: undefined as SiteImage | undefined,
+  location: locations["puerto-banus"],
+  title: { en: "Jet Ski add-on", es: "Extra Jet Ski", fr: "Option Jet Ski", de: "Jet Ski Zusatzoption" },
+  kicker: { en: "Add-on", es: "Extra", fr: "Option", de: "Zusatzoption" },
+  unit: { en: "per Jet Ski · 1 hour", es: "por Jet Ski · 1 hora", fr: "par Jet Ski · 1 heure", de: "pro Jet Ski · 1 Stunde" },
+  description: { en: "Book together with any private boat charter.", es: "Reserva junto con cualquier charter privado.", fr: "À réserver avec tout charter privé.", de: "Zusammen mit jeder privaten Charterfahrt buchbar." },
+  quantity: { en: "Jet Skis", es: "Jet Skis", fr: "Jet Skis", de: "Jet Skis" },
+  none: { en: "No add-on", es: "Sin extra", fr: "Sans option", de: "Keine Zusatzoption" },
+  question: { en: "Can I add a jet ski?", es: "¿Puedo añadir un Jet Ski?", fr: "Puis-je ajouter un Jet Ski ?", de: "Kann ich einen Jet Ski dazubuchen?" },
 };
 
 export interface Boat {

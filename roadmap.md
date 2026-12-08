@@ -1,3 +1,8 @@
+## December booking content
+- [x] Update four-language deposit and captain cancellation terms consistently
+- [x] Add optional Jet Ski charter extra without standalone pages or price changes
+- [x] Verify tests, generated HTML and booking messages; redeploy assistant
+
 # Princess V48 and fleet refresh
 
 ## Private-only catamaran catalog

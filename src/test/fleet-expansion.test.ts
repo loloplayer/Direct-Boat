@@ -37,12 +37,12 @@ describe("November fleet rules", () => {
     expect(privateCharterIncludes.map(i => i.en)).toEqual(["Skipper and crew", "Fuel", "Water", "Soft drinks and two bottles of cava", "Snacks and crisps", "Towels", "Paddle board", "Snorkelling gear", "Bluetooth music"]);
     for (const boat of boats) expect(boat.includes).toEqual(privateCharterIncludes);
   });
-  it("removes Jet Ski products, prices, routes and assistant offers", () => {
+  it("keeps Jet Ski standalone products, prices and routes removed", () => {
     expect(waterActivities.map(a => a.id)).toEqual(["parasailing", "towables", "watersports", "eco"]);
     expect(Object.keys(activityPrices)).toEqual(["parasailing", "towables", "watersports", "eco"]);
     expect(publicRoutes.some(route => /jet.?ski/i.test(route))).toBe(false);
     expect(generateSitemap()).not.toMatch(/jet.?ski/i);
-    expect(fleetKnowledge).not.toMatch(/jet.?ski|EUR 200 per hour/i);
+    expect(fleetKnowledge).toContain("Jet Ski add-on only: EUR 200 per Jet Ski for 1 hour");
   });
   it.each(["en", "es", "fr", "de"] as const)("registers and books additions in %s", lang => {
     for (const slug of ["sea-ray-sundancer-540", "sea-ray-260"]) {
