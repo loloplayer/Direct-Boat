@@ -25,6 +25,7 @@ export type Database = {
           referrer: string | null
           user_agent: string | null
         }
+        ComputedFields: never
         Insert: {
           activity?: string | null
           created_at?: string
@@ -62,6 +63,7 @@ export type Database = {
           requested_date: string
           source: string
         }
+        ComputedFields: never
         Insert: {
           boat_slug: string
           created_at?: string
@@ -104,6 +106,7 @@ export type Database = {
           session_id: string
           summary: string | null
         }
+        ComputedFields: never
         Insert: {
           boat_interest?: string | null
           contact?: string | null
