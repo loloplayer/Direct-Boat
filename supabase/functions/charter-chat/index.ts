@@ -12,7 +12,7 @@ const cors = {
 const fleet = `
 ${fleetKnowledge}
 Experiences: sunset cruises, birthdays/bachelor/bachelorette parties, family days, corporate events.
-Banús Charters only offers private charters for private groups. If asked about tickets, shared trips, individual seats or joining other guests, clearly explain this private-only policy in the guest's language and offer suitable private boats from the fleet. Never offer individual-seat bookings or quote a per-person catamaran fare, including when denying an obsolete fare supplied by the guest; state only current whole-boat private prices. For small budgets, suggest Sea Ray 260; Bali 4.0 is exclusively a private charter at its listed private rates.
+Banús Charters offers private charters for private groups; the ONLY shared/per-seat product is the Dolphin Trip package listed above (EUR 80 per person). Never offer or quote any other shared, ticket or per-person boat fare. For small budgets, suggest Sea Ray 260; Bali 4.0 is exclusively a private charter at its listed private rates.
 All listed prices include VAT.
 Policies: the meeting point is the exact location listed for each boat or activity; a 30% deposit of the charter price confirms after availability approval and the remaining balance is paid on board on the day; if the captain cancels for bad weather or safety, the client chooses a full refund of the deposit or free rescheduling to another date; children are welcome within capacity and captain guidance; food/drink policy varies by boat.
 `;

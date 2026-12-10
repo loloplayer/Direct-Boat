@@ -12,3 +12,4 @@ Project catalog knowledge rule: Generate private fleet and activity assistant kn
 Project booking policy rule: Keep localized payment and captain-cancellation wording in shared booking policy data so FAQ, terms, guides and assistant agree.
 Project add-on rule: Keep optional charter extras in the central catalog and pass their selected quantities to the existing boat booking message; never register an add-on as a standalone activity.
 Project activity booking rule: Remaining water activity cards use The Point referral tracking, so partner inquiries keep the correct booking channel.
+- Packages live in src/data/packages.ts and derive private prices from fleetPrices by duration; only the Dolphin Trip per-person price is stored separately in fleet.ts — keeps package prices identical to boat prices.

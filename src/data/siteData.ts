@@ -28,14 +28,14 @@ export interface SiteVideo {
   poster: SiteImage;
 }
 
-const image = (name: string, width: number, height: number, large = Math.min(width, 1200)): SiteImage => ({
+export const image = (name: string, width: number, height: number, large = Math.min(width, 1200)): SiteImage => ({
   src: `/media/${name}-${large === 1080 ? 1200 : large}.webp`,
   srcSet: width > 640 ? `/media/${name}-640.webp 640w, /media/${name}-${large}.webp ${large}w` : undefined,
   width,
   height,
 });
 
-const hi = (name: string, width: number, height: number): SiteImage => ({
+export const hi = (name: string, width: number, height: number): SiteImage => ({
   src: `/media/${name}-1200.webp`,
   srcSet: `/media/${name}-640.webp 640w, /media/${name}-1200.webp 1200w, /media/${name}-2000.webp 2000w`,
   width,

@@ -65,3 +65,7 @@ export const activityPrices: Record<string, PriceOption[]> = {
   ].map(([en, es, fr]) => ({ label: label(`${en} · 1 hour`, `${es} · 1 hora`, `${fr} · 1 heure`), price: 35 })),
 };
 
+
+/** Dolphin Trip is the only shared (per-seat) format offered. */
+export const dolphinTripPricePerPerson = 80;
+export const dolphinTripMaxPeople = 10;
