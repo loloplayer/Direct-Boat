@@ -1,4 +1,4 @@
-import { boats, hi, image, type Lang, type Localized, type SiteImage } from "./siteData";
+import { boats, image, type Lang, type Localized, type SiteImage } from "./siteData";
 import { dolphinTripMaxPeople, dolphinTripPricePerPerson, fleetPrices } from "./fleet";
 
 export interface CharterPackage {
@@ -15,27 +15,27 @@ export interface CharterPackage {
 }
 
 export const charterPackages: CharterPackage[] = [
-  { id: "sunset-cava", hours: 3, boatSlugs: ["catamaran-bali-4"], image: hi("catamaran-sunset", 1500, 2000),
+  { id: "sunset-cava", hours: 3, boatSlugs: ["catamaran-bali-4"], image: image("pkg-sunset-cava", 1600, 1200),
     name: { en: "Sunset & Cava", es: "Atardecer y Cava", fr: "Coucher de soleil & Cava", de: "Sonnenuntergang & Cava" },
     summary: { en: "Catamaran Bali 4.0 · 3 h at sunset", es: "Catamarán Bali 4.0 · 3 h al atardecer", fr: "Catamaran Bali 4.0 · 3 h au coucher du soleil", de: "Katamaran Bali 4.0 · 3 Std. zum Sonnenuntergang" },
     includes: { en: "A bottle of cava included at no extra cost.", es: "Una botella de cava incluida sin coste extra.", fr: "Une bouteille de cava incluse sans supplément.", de: "Eine Flasche Cava ohne Aufpreis inklusive." },
-    alt: { en: "Catamaran at sunset in Marbella", es: "Catamarán al atardecer en Marbella", fr: "Catamaran au coucher du soleil à Marbella", de: "Katamaran bei Sonnenuntergang in Marbella" } },
-  { id: "birthday", hours: 3, boatSlugs: ["catamaran-bali-4", "azimut-39-fly"], image: hi("catamaran-dj", 1500, 2000),
+    alt: { en: "Couple relaxing on a boat deck at sunset", es: "Pareja relajándose en la cubierta de un barco al atardecer", fr: "Couple se détendant sur le pont d'un bateau au coucher du soleil", de: "Paar entspannt bei Sonnenuntergang an Deck eines Bootes" } },
+  { id: "birthday", hours: 3, boatSlugs: ["catamaran-bali-4", "azimut-39-fly"], image: image("pkg-birthday", 1600, 1200),
     name: { en: "Birthday at Sea", es: "Cumpleaños en el mar", fr: "Anniversaire en mer", de: "Geburtstag auf See" },
     summary: { en: "Bali 4.0 or Azimut 39 Fly · 3 h", es: "Bali 4.0 o Azimut 39 Fly · 3 h", fr: "Bali 4.0 ou Azimut 39 Fly · 3 h", de: "Bali 4.0 oder Azimut 39 Fly · 3 Std." },
     includes: { en: "Cava and simple birthday decoration on board, at no extra cost.", es: "Cava y decoración sencilla de cumpleaños a bordo, sin coste extra.", fr: "Cava et décoration d'anniversaire simple à bord, sans supplément.", de: "Cava und schlichte Geburtstagsdekoration an Bord, ohne Aufpreis." },
-    alt: { en: "Birthday party on a catamaran in Marbella", es: "Fiesta de cumpleaños en catamarán en Marbella", fr: "Fête d'anniversaire en catamaran à Marbella", de: "Geburtstagsfeier auf einem Katamaran in Marbella" } },
-  { id: "family-day", hours: 4, boatSlugs: ["catamaran-bali-4"], image: hi("catamaran-group-bow", 2400, 1800),
+    alt: { en: "Friends celebrating with drinks on a boat", es: "Amigos celebrando con copas en un barco", fr: "Amis célébrant avec des verres sur un bateau", de: "Freunde feiern mit Getränken auf einem Boot" } },
+  { id: "family-day", hours: 4, boatSlugs: ["catamaran-bali-4"], image: image("pkg-family-day", 1600, 1200),
     name: { en: "Family Day", es: "Día en familia", fr: "Journée en famille", de: "Familientag" },
     summary: { en: "Catamaran Bali 4.0 · 4 h", es: "Catamarán Bali 4.0 · 4 h", fr: "Catamaran Bali 4.0 · 4 h", de: "Katamaran Bali 4.0 · 4 Std." },
     includes: { en: "Swim stop, relaxed route and cava for the adults, at no extra cost.", es: "Parada para baño, ruta tranquila y cava para los adultos, sin coste extra.", fr: "Arrêt baignade, itinéraire tranquille et cava pour les adultes, sans supplément.", de: "Badestopp, entspannte Route und Cava für die Erwachsenen, ohne Aufpreis." },
-    alt: { en: "Family on the bow of a catamaran in Marbella", es: "Familia en la proa de un catamarán en Marbella", fr: "Famille à la proue d'un catamaran à Marbella", de: "Familie am Bug eines Katamarans in Marbella" } },
-  { id: "dolphin-trip", hours: 2, boatSlugs: ["catamaran-bali-4"], image: image("gallery_dolphins", 640, 480, 640),
+    alt: { en: "Family with children on the deck of a boat", es: "Familia con niños en la cubierta de un barco", fr: "Famille avec enfants sur le pont d'un bateau", de: "Familie mit Kindern an Deck eines Bootes" } },
+  { id: "dolphin-trip", hours: 2, boatSlugs: ["catamaran-bali-4"], image: image("pkg-dolphin-trip", 1600, 1200),
     shared: { pricePerPerson: dolphinTripPricePerPerson, maxPeople: dolphinTripMaxPeople },
     name: { en: "Dolphin Trip (shared)", es: "Excursión de delfines (compartida)", fr: "Sortie dauphins (partagée)", de: "Delfintour (geteilt)" },
     summary: { en: "Catamaran · 2 h · small groups, max 10 people per departure", es: "Catamarán · 2 h · grupos reducidos, máx. 10 personas por salida", fr: "Catamaran · 2 h · petits groupes, 10 personnes max. par départ", de: "Katamaran · 2 Std. · kleine Gruppen, max. 10 Personen pro Abfahrt" },
     includes: { en: "Book 1 or more seats. We'll fit you into the next departure. Dolphins are wild, sightings not guaranteed.", es: "Reserva 1 o más plazas. Te incluimos en la próxima salida. Los delfines son salvajes, avistamiento no garantizado.", fr: "Réservez 1 place ou plus. Nous vous plaçons sur le prochain départ. Les dauphins sont sauvages, observation non garantie.", de: "Buchen Sie 1 oder mehr Plätze. Wir planen Sie für die nächste Abfahrt ein. Delfine sind Wildtiere, Sichtungen nicht garantiert." },
-    alt: { en: "Dolphins off the coast of Marbella", es: "Delfines frente a la costa de Marbella", fr: "Dauphins au large de Marbella", de: "Delfine vor der Küste von Marbella" } },
+    alt: { en: "Dolphins jumping in the sea", es: "Delfines saltando en el mar", fr: "Dauphins sautant dans la mer", de: "Delfine springen im Meer" } },
 ];
 
 export const packageOption = (pkg: CharterPackage, slug: string) => {
